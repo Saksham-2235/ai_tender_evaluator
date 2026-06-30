@@ -1,8 +1,7 @@
 # CRPF Tender Evaluation Platform
 
 > **AI-Based Tender Evaluation & Eligibility Analysis for Government Procurement**  
-> Decision-Support Platform for CRPF · Round 1 Proposal · Team Conviction  
-> Indian Institute of Technology Kharagpur
+> Decision-Support Platform for CRPF
 
 ---
 
@@ -34,7 +33,6 @@
 
 ## 1. What We Are Building
 
-Most hackathon solutions treat this as a "document Q&A" problem. It is not. This is an **explainable, auditable, adversarial-robust decision-support problem** inside a regulated procurement workflow.
 
 The platform:
 - Extracts eligibility criteria from tender documents
@@ -405,7 +403,7 @@ Password: admin123
 
 To log out, clear the `crpf_auth` cookie from browser DevTools → Application → Cookies.
 
-**Note for teammates:** Replace the hardcoded credential check in `app/login/page.tsx` with a real API call when JWT auth is implemented. The cookie name and middleware check pattern are already in place.
+Replace the hardcoded credential check in `app/login/page.tsx` with a real API call when JWT auth is implemented. The cookie name and middleware check pattern are already in place.
 
 ---
 
@@ -583,15 +581,6 @@ This project uses Docker Compose V2 (`docker compose` with a space). If you get 
 
 ---
 
-## 11. Team & Division of Work
-
-| Member | Responsibility |
-|---|---|
-| **Akshat Priyadarshi** | Layer 1 Backend (Secure Ingestion), Frontend Dashboard |
-| **Saksham Sinha** | Layer 2 (Document Processing — OCR, Layout) |
-| **Jasmeet Singh Chadda** | Layer 3-4(Criterion & Evidence Extraction, Evidence Graph) |
-| **Rudra Pratap** | Layers 5 (Evaluation Engine) |
-
 ---
 
 ## 12. Roadmap — Layers 2–7
@@ -615,14 +604,14 @@ Integration point: Layer 2 also finalises `classification_status` for documents 
 
 ### Layer 3 — Criterion & Evidence Extraction
 
-**Owner:** Rudra Pratap
+
 
 3a — Tender Criterion Extractor: Outputs structured Criterion DNA schema (see proposal Section 6)
 3b — Bidder Evidence Extractor: Criterion-driven extraction with dual-path (regex + LLM) and disagreement escalation
 
 ### Layers 4–5 — Evidence Graph & Evaluation Engine
 
-**Owner:** Akshat Priyadarshi
+
 
 Layer 4: Bipartite weighted Evidence Graph — criterion nodes ↔ evidence nodes, weighted edges, satisfaction threshold at 1.0
 Layer 5: Hybrid engine — deterministic rules for ~80% of criteria, LLM-backed judgment only for semantic similarity and ambiguous cases. Confidence-gated routing with isotonic regression calibration.
@@ -639,4 +628,3 @@ One-button RTI-disclosable PDF per bidder — redacted of other bidders' commerc
 
 > **Every verdict is subject to procurement officer sign-off.**  
 > This system is a decision-support tool, not a decision-maker.  
-> Prepared for Round 1 Submission · Team Conviction · IIT Kharagpur
