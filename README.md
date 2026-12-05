@@ -11,12 +11,11 @@
 | **Project Title** | CRPF Tender Evaluation Platform (`ai_tender_evaluator`) |
 | **Summary** | An end-to-end, AI-powered decision-support and secure document ingestion platform designed for Central Reserve Police Force (CRPF) procurement officers to extract eligibility criteria from tender documents, parse heterogeneous bidder submissions, and generate explainable, courtroom-grade audit verdicts. |
 | **Kind of Project** | Internship / Applied Government Decision-Support System |
-| **Timeline** | May 2026 – July 2026 |
 | **Current Status** | Working Prototype (Layer 1 Secure Ingestion & Full-Stack Evaluation Console Complete; Layers 2–7 Architected) |
 | **Ownership & Contribution** | **Solo Developer (100% Ownership)** — Architected, designed, implemented, tested, and containerized the entire system end-to-end (system architecture, backend microservices, database schema, security/audit pipelines, frontend dashboard, and Docker orchestration). |
-| **Author** | Saksham Sinha (`23EC39019`, Department of E&ECE, IIT Kharagpur) |
+| **Author** | Saksham Sinha |
 
-### Core Deliverables Built End-to-End (100% Solo Work)
+### Core Deliverables Built End-to-End 
 * **Architected** the complete 7-layer modular ingestion and evaluation pipeline designed for deterministic reproducibility and CVC/judicial auditability.
 * **Engineered** the Layer 1 Secure Ingestion microservice in **FastAPI**, integrating real-time **ClamAV** antivirus scanning over TCP (`pyclamd`), **SHA-256** cryptographic hashing, 3-tier document classification, and database-backed deduplication.
 * **Designed** an append-only, hash-chained **PostgreSQL** audit ledger (`audit_ledger`) with cryptographic tamper-verification endpoints (`GET /api/v1/audit/verify`) and RBAC-enforced file vaulting (`vault_access`).
